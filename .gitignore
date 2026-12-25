@@ -19,6 +19,9 @@ AccessKey.csv
 *.secret.csv
 
 # Local tooling / personal config
+.idea/
+__pycache__/
+*.pyc
 .claude/*
 !.claude/skills/
 !.claude/skills/**
@@ -34,3 +37,6 @@ _pose_video_frames/
 # Local reference media not used by miniprogram runtime
 pose/
 video/
+
+# Local multi-agent task records (keep framework & config tracked)
+multi-agent/records/

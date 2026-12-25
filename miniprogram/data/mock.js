@@ -282,7 +282,7 @@ const profile = {
   gender: '男',
   healthLevel: '良好',
   avatar: '/assets/images/xiao-e-icons/role-elder.png',
-  phone: '19857520189'
+  phone: ''
 }
 
 const settings = {

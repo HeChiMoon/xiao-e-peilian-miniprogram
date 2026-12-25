@@ -2,7 +2,7 @@
 
 更新时间：2026-07-02
 版本：V3.0  
-项目目录：`D:\微信小程序`  
+项目目录：`<项目根目录>`  
 小程序 AppID：`wxde26c0a5776ed40b`
 
 ---
@@ -643,10 +643,10 @@
 相关文件：
 
 - 小程序图标：`miniprogram/assets/images/xiao-e-icons/`
-- 设计师交付说明：`docs/ICON_DESIGN_BRIEF_FOR_DESIGNER.md`
-- 自用图标规范：`docs/ICON_GUIDELINES.md`
-- 整理后设计素材：`design-assets/newpic-ready/`
-- 原始设计素材：`design-assets/newpic-source/`
+- 设计师交付说明：`file:///D:/XiaoE-External-Docs/legacy-docs/ICON_DESIGN_BRIEF_FOR_DESIGNER.md`（已归档至外部文档中心）
+- 自用图标规范：`file:///D:/XiaoE-External-Docs/legacy-docs/ICON_GUIDELINES.md`（已归档至外部文档中心）
+- 整理后设计素材：`file:///D:/XiaoE-External-Docs/archive-media/design-assets/newpic-ready/`（已无损归档至外部文档中心）
+- 原始设计素材：`file:///D:/XiaoE-External-Docs/archive-media/design-assets/newpic-source/`（已无损归档至外部文档中心）
 
 ---
 

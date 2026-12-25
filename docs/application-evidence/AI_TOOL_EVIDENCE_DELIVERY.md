@@ -15,8 +15,8 @@
 建议截图内容：
 
 - Codex 对话中关于需求拆解、代码修改、问题排查、UI 打磨或文档整理的记录。
-- 如果要展示 Skill 配置，可截取 `C:\Users\HP\.codex\skills\xiao-e-project-context\SKILL.md`、`C:\Users\HP\.codex\skills\xiao-e-demo-polish\SKILL.md` 等文件内容。
-- 也可以截取本项目内归档的 AI 技能文档，例如 `D:\微信小程序\docs\AI_SKILLS.md` 或 `D:\微信小程序\docs\ai-skills\` 目录。
+- 如果要展示 Skill 配置，可截取 `%USERPROFILE%\.codex\skills\xiao-e-project-context\SKILL.md`、`%USERPROFILE%\.codex\skills\xiao-e-demo-polish\SKILL.md` 等文件内容。
+- 也可以截取本项目内归档的 AI 技能文档，例如 `docs/AI_SKILLS.md` 或 `docs/ai-skills/` 目录。
 
 注意：
 
@@ -30,9 +30,9 @@
 建议截图页面：
 
 - 小程序页面：`pages/chat/index`
-- 前端源码：`D:\微信小程序\miniprogram\pages\chat\index.js`
-- 服务封装：`D:\微信小程序\miniprogram\services\voiceService.js`
-- 云函数：`D:\微信小程序\cloudfunctions\voiceService\index.js`
+- 前端源码：`miniprogram/pages/chat/index.js`
+- 服务封装：`miniprogram/services/voiceService.js`
+- 云函数：`cloudfunctions/voiceService/index.js`
 
 截图最好展示：
 
@@ -42,7 +42,7 @@
 
 已有候选截图：
 
-- `D:\微信小程序\docs\application-evidence\screenshots\weapp-polish-chat.png`
+- `docs/application-evidence/screenshots/weapp-polish-chat.png`
 
 如果 UI 已变化，优先用真机或开发者工具重新截图。
 
@@ -58,11 +58,11 @@
 
 相关源码：
 
-- `D:\微信小程序\miniprogram\pages\pose\camera.js`
-- `D:\微信小程序\miniprogram\pages\pose\history.js`
-- `D:\微信小程序\miniprogram\pages\pose\detail.js`
-- `D:\微信小程序\miniprogram\services\poseService.js`
-- `D:\微信小程序\cloudfunctions\poseService\index.js`
+- `miniprogram/pages/pose/camera.js`
+- `miniprogram/pages/pose/history.js`
+- `miniprogram/pages/pose/detail.js`
+- `miniprogram/services/poseService.js`
+- `cloudfunctions/poseService/index.js`
 
 截图最好展示：
 
@@ -80,9 +80,9 @@
 
 相关源码：
 
-- `D:\微信小程序\miniprogram\pages\caregiver\index.js`
-- `D:\微信小程序\miniprogram\services\bindingService.js`
-- `D:\微信小程序\cloudfunctions\bindingService\index.js`
+- `miniprogram/pages/caregiver/index.js`
+- `miniprogram/services/bindingService.js`
+- `cloudfunctions/bindingService/index.js`
 
 截图最好展示：
 
@@ -96,7 +96,7 @@
 
 建议截图文件：
 
-- `D:\微信小程序\cloudfunctions\voiceService\index.js`
+- `cloudfunctions/voiceService/index.js`
 
 建议截图位置：
 
@@ -117,7 +117,7 @@
 
 建议截图文件：
 
-- `D:\微信小程序\cloudfunctions\poseService\index.js`
+- `cloudfunctions/poseService/index.js`
 
 建议截图位置：
 

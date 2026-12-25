@@ -5,17 +5,18 @@ function textHas(value, keywords) {
 
 function getReportRisk(report) {
   if (!report) return 'unknown'
+  if (report.safetyFlags && report.safetyFlags.blocked) return 'high'
   const level = String(report.level || report.levelText || '').toLowerCase()
   const score = Number(report.score) || 0
-  if (level.indexOf('high') >= 0 || level.indexOf('高') >= 0 || score >= 24) return 'high'
-  if (level.indexOf('middle') >= 0 || level.indexOf('中') >= 0 || level.indexOf('关注') >= 0 || score >= 12) return 'middle'
+  if (level.indexOf('high') >= 0 || level.indexOf('高') >= 0 || level.indexOf('专业评估') >= 0 || score >= 12) return 'high'
+  if (level.indexOf('medium') >= 0 || level.indexOf('middle') >= 0 || level.indexOf('中') >= 0 || level.indexOf('关注') >= 0 || score >= 6) return 'medium'
   return 'low'
 }
 
 function getPoseRisk(pose) {
   if (!pose) return 'unknown'
   if (pose.riskLevel === 'high') return 'high'
-  if (pose.riskLevel === 'middle') return 'middle'
+  if (pose.riskLevel === 'medium' || pose.riskLevel === 'middle') return 'medium'
   return 'low'
 }
 
@@ -59,7 +60,7 @@ function scoreVideo(video, context) {
   if (video.id === 'v2') {
     score += 10
     reasons.push('训练前先热身更稳妥')
-    if (completedCount === 0 || reportRisk === 'middle' || poseRisk === 'middle') {
+    if (completedCount === 0 || reportRisk === 'medium' || poseRisk === 'medium') {
       score += 14
       reasons.push('适合开始今日训练前观看')
     }

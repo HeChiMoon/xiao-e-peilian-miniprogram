@@ -1,0 +1,25 @@
+{
+    "multi-agent-safety-gate":  {
+                                    "PreToolUse":  [
+                                                       {
+                                                           "matcher":  "write_file|edit_file|run_command",
+                                                           "hooks":  [
+                                                                         {
+                                                                             "type":  "command",
+                                                                             "command":  "python -B scripts/verify-gates.py --mode pre-tool",
+                                                                             "timeout":  10
+                                                                         }
+                                                                     ]
+                                                       }
+                                                   ]
+                                },
+    "multi-agent-stop-gate":  {
+                                  "Stop":  [
+                                               {
+                                                   "type":  "command",
+                                                   "command":  "python -B scripts/verify-gates.py --mode stop",
+                                                   "timeout":  15
+                                               }
+                                           ]
+                              }
+}

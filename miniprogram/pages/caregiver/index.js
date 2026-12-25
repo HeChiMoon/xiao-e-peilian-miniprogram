@@ -38,7 +38,7 @@ function extractBindingCode(raw) {
       return String(parsed.bindingCode).trim()
     }
   } catch (error) {
-    // ignore invalid JSON payload
+    // Docs: file:///D:/XiaoE-External-Docs/code-notes.md#caregiver-qr-json-parse
   }
 
   return decoded

@@ -1,6 +1,6 @@
 # 微信云开发初始化说明
 
-更新时间：2026-05-31  
+更新时间：2026-12-25  
 云环境 ID：`cloud1-7gh2sy5r1102b28c`
 
 ## 1. 当前适用范围
@@ -98,7 +98,7 @@
 
 ## 3. 建议部署方式
 
-1. 用微信开发者工具导入项目根目录 `D:\微信小程序`
+1. 用微信开发者工具导入项目根目录 `<项目根目录>`
 2. 选择云环境 `cloud1-7gh2sy5r1102b28c`
 3. 对每个业务云函数选择“上传并部署：云端安装依赖”
 4. 部署完成后重新编译小程序
@@ -165,6 +165,10 @@
 - `summary`
 - `suggestion`
 - `answers`
+- `dimensionScores`：分维度得分对象，包含 `pain`、`mobility`、`strength`、`balance`、`fallRisk`、`dailyImpact`
+- `dimensionStates`：分维度风险档位对象，各项取值为 `low` / `medium` / `high`
+- `safetyFlags`：安全阻断标记对象，包含 `blocked`、`reasons`
+- `recommendationProfile`：训练推荐画像对象，包含 `painStage`、`mobilityStage`、`strengthStage`、`balanceStage`、`recommendedOrder`、`actionHints`
 - `createdAt`
 - `savedAt`
 - `updatedAt`
@@ -172,6 +176,7 @@
 说明：
 
 - 当前只保留最近一次测评结果
+- 当前按 6.26 下肢功能筛查结构落库，`level` 取值为 `low` / `medium` / `high`
 
 ### `caregiver_bindings`
 
@@ -246,8 +251,8 @@
 
 - `cacheKey`
 - `speechText`
-- `model`
-- `voice`
+- `ttsModel`（早期命名为 `model`）
+- `ttsVoice`（早期命名为 `voice`）
 - `fileID`
 - `cloudPath`
 - `textLength`

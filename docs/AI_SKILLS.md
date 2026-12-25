@@ -63,29 +63,18 @@ rtk gain -p
 - `xiao-e-prd-sync`：PRD、项目状态、成果表述和范围边界同步。
 - `xiao-e-subscription-messages`：微信订阅消息、提醒任务和模板字段接入。
 
-## Claude Code 统一入口
+## 统一多智能体与外部文档入口
 
-Claude Code 进入项目时应先读取根目录的 `CLAUDE.md`。项目共享规则仍以 `docs/AI_SKILLS.md` 和 `docs/ai-skills/` 为准。
+- Antigravity / 通用多智能体入口：见根目录 `AGENTS.md` 与 `.antigravity/rules/multi-agent-architecture.mdc`（四角色异构架构：Gemini 4 Neon 主控、CodexGPT 6.2 执行、DeepSeek Flash 1214 严格只读审查、Grok 4.7 免审批自主搜索）。
+- 权威外部规则与代码说明中心：`file:///D:/XiaoE-External-Docs/rules-guide.md` 与 `file:///D:/XiaoE-External-Docs/code-notes.md`。
+- Claude Code 进入项目时读取根目录 `CLAUDE.md` 与 `.claude/skills/`（纯英文 ASCII，已纳入 Git 跟踪），与 `docs/ai-skills/` 保持语义同步；仅 `.claude/settings.json`、`.claude/settings.local.json`、`.claude/worktrees/` 保留为本机未跟踪个人配置。
 
-`.claude/` 目录继续作为本机个人配置保留，不进入 Git。旧 `.claude/skills` 中有价值的内容已经收敛到项目共享 skills：
+旧 `.claude/skills` 中有价值的内容已收敛到项目共享 skills：
 
 - `frontend-design` 的通用审美要求，收敛到 `xiao-e-demo-polish`，并以适老化小程序为优先，不照搬网页炫技风格。
 - `prd-skill` 收敛到 `xiao-e-prd-sync`。
 - `wechat-subscription-guide` 收敛到 `xiao-e-subscription-messages`。
 
-## 项目内源文件与本机安装副本
+## 项目内源文件与本机 Codex 副本
 
-项目内源文件位于：
-
-```text
-docs/ai-skills/
-```
-
-本机 Codex 自动发现副本位于：
-
-```text
-C:\Users\HP\.codex\skills\
-```
-
-更新时建议先改 `docs/ai-skills/`，再同步到本机 Codex skills 目录。
-
+项目内跨 AI 源文件位于 `docs/ai-skills/`，Claude Code 入口位于 `.claude/skills/`；若本机同时使用 Codex 全局 skills（`%USERPROFILE%\.codex\skills\`），更新项目 skills 时同步保持一致即可。

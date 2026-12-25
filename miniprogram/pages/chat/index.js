@@ -295,7 +295,7 @@ Page({
     this.recordStartTime = Date.now()
     this.setData({ voiceStatus: '准备录音，请继续按住。' })
 
-    // 部分机型拒绝权限后既不 onStart 也不 onError，设个保险超时
+    // Docs: file:///D:/XiaoE-External-Docs/code-notes.md#chat-voice-record-safety-timer
     if (this._recordSafetyTimer) {
       clearTimeout(this._recordSafetyTimer)
     }

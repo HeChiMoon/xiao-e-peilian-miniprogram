@@ -1,6 +1,6 @@
 ---
 name: xiao-e-project-context
-description: Load the current product, architecture, terminology, boundaries, and handoff facts for the Xiao-E Peilian WeChat mini-program. Use when working on D:\微信小程序, reviewing project status, syncing docs, onboarding another AI/developer, answering "项目现状/下一步/为什么这么做", or before any broad feature planning for this mini-program.
+description: Load the current product, architecture, terminology, boundaries, and handoff facts for the Xiao-E Peilian WeChat mini-program. Use when working on this repository, reviewing project status, syncing docs, onboarding another AI/developer, answering "项目现状/下一步/为什么这么做", or before any broad feature planning for this mini-program.
 ---
 
 # Xiao-E Project Context
@@ -10,9 +10,9 @@ Use this skill to align on current project reality before planning or making bro
 ## Required Workflow
 
 1. Prefer RTK for project-wide reads:
-   - `wsl -d Ubuntu-24.04 -- bash -lc 'cd /mnt/d/微信小程序 && rtk read PROJECT_STATUS.md'`
-   - `wsl -d Ubuntu-24.04 -- bash -lc 'cd /mnt/d/微信小程序 && rtk read README.md'`
-   - `wsl -d Ubuntu-24.04 -- bash -lc 'cd /mnt/d/微信小程序 && rtk git status'`
+   - `rtk read PROJECT_STATUS.md`
+   - `rtk read README.md`
+   - `rtk git status`
 2. Read exact files directly when editing or when RTK is too summarized.
 3. Treat `PROJECT_STATUS.md`, `README.md`, and `PRD.md` as the current source of truth, but verify against code before changing behavior.
 4. Preserve dirty user changes. Do not revert unrelated modifications.
@@ -34,8 +34,8 @@ For final commit and push decisions, use Windows Git in PowerShell as the source
 ## Current Truth Set
 
 - Product: WeChat mini-program demo for elderly knee rehabilitation coaching.
-- Main project path: `D:\微信小程序`.
-- WSL project path: `/mnt/d/微信小程序`.
+- Windows project path: `<repo-root>` (the repository root on the project drive).
+- WSL project path: the same repository mounted under `/mnt/<drive>`.
 - Cloud environment: `cloud1-7gh2sy5r1102b28c`.
 - AppID in recent project config: `wxde26c0a5776ed40b`.
 - Main roles: elder and caregiver. Admin is mock/display only.

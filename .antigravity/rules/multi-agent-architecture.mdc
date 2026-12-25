@@ -1,0 +1,20 @@
+---
+description: 当前工作区的四角色多智能体、外部文档优先、内外审批分流与 URL-only 注释规范
+alwaysApply: true
+---
+
+# 多 agent 与自动化架构
+
+工作位置固定为 `D:\微信小程序`。详细配置见 `multi-agent/`，权威规则主源为 `file:///D:/XiaoE-External-Docs/rules-guide.md`（代码说明见 `file:///D:/XiaoE-External-Docs/code-notes.md`）。
+
+- 主控：Antigravity 原生 `Gemini 4 Neon`（`gemini-4-neon`），总控、拆单、调度与保存审查意见至 `multi-agent/records/`，无需配置本机 `GEMINI_API_KEY`。
+- 执行：CodexGPT 6.2（默认 `gpt-6.2-sol`，高难度 `-HighDifficulty` 切 `gpt-6.2-astra`），经 `.agents/scripts/codex-exec.ps1` 与 `.agents/agents/executor-codex.md` 执行，仅改分配范围，不得自行宣称审查通过。
+- 审查：DeepSeek Flash 1214（`deepseek-flash`），经 `%LOCALAPPDATA%\Codex\deepseek-review.json` 与 `.agents/scripts/deepseek-review.ps1`、`.agents/agents/reviewer-deepseek.md` 执行，严格只读、禁止改文件、禁止写 `records/`。
+- 搜索：Grok 4.7（`grok-4.7`），经本机 Grok CLI 与 `.agents/scripts/grok-search.ps1`、`.agents/agents/search-grok.md` 执行；普通检索与领域专精辅助默认免审批自主执行，仅命中 `multi-agent/config/permissions.md` 的 5 类红线时暂停请示。
+
+## 治理与安全铁律
+
+- 新增或修改规则时优先更新外部文档中心；工作区内不另建重复的 `GEMINI.md`。
+- 代码文件禁止保留不含有效外部 URL（`http(s)://` 或 `file:///`）的注释或 docstring（仅豁免首行 shebang / UTF-8 编码声明）。
+- 严禁修改受保护只读路径（`docs/source-materials、docs/application-evidence、docs/APPLICATION_FORM_DRAFT.md、design-assets/source-originals、design-assets/newpic-source`）；项目外副作用（发邮件/消息、外部写入、`git push`/PR、云端部署、登录付费）一律先预览确认；`/schedule` 仅出草稿；`/goal` 与返工绑定 3 轮熔断上限。
+- 严禁将 API Key、Token、账号邮箱或可识别敏感隐私写入项目文件或外发。

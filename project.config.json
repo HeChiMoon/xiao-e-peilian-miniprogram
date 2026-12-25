@@ -85,19 +85,31 @@
       },
       {
         "type": "folder",
-        "value": "design-assets"
+        "value": ".agents"
+      },
+      {
+        "type": "folder",
+        "value": ".antigravity"
+      },
+      {
+        "type": "folder",
+        "value": ".idea"
+      },
+      {
+        "type": "folder",
+        "value": "multi-agent"
+      },
+      {
+        "type": "file",
+        "value": "AGENTS.md"
+      },
+      {
+        "type": "file",
+        "value": "CLAUDE.md"
       },
       {
         "type": "folder",
         "value": "docs"
-      },
-      {
-        "type": "folder",
-        "value": "pose"
-      },
-      {
-        "type": "folder",
-        "value": "video"
       },
       {
         "type": "file",
