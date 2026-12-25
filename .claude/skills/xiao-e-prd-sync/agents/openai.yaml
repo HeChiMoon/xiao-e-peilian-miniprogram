@@ -1,3 +1,0 @@
-display_name: Xiao-E PRD Sync
-short_description: Keeps Xiao-E PRD, status docs, and claims accurate.
-default_prompt: Use the Xiao-E PRD sync skill to update docs according to current project reality.

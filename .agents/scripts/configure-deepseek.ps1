@@ -1,4 +1,4 @@
-# Docs: file:///D:/XiaoE-External-Docs/code-notes.md#configure-deepseek
+# Docs: https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes#configure-deepseek
 [CmdletBinding()]
 param()
 

@@ -1,4 +1,4 @@
-﻿# Docs: file:///D:/XiaoE-External-Docs/code-notes.md#codex-exec
+﻿# Docs: https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes#codex-exec
 [CmdletBinding()]
 param(
     [string]$Prompt,

@@ -1,111 +1,111 @@
 {
-    "schema_version": "2.0",
-    "project_name": "小鹅陪练（起步轻盈）",
-    "workspace": "D:\\微信小程序",
-    "multi_agent_dir": "multi-agent",
-    "external_docs_dir": "D:\\XiaoE-External-Docs",
-    "external_docs_url": "file:///D:/XiaoE-External-Docs/rules-guide.md",
-    "code_notes_url": "file:///D:/XiaoE-External-Docs/code-notes.md",
-    "domain_focus": "微信小程序与微信云开发（CloudBase）、适老化膝关节康复交互、阿里云BodyPosture姿态识别、DashScope语音问答及合规要求",
-    "protected_dirs": [
-        "docs/source-materials",
-        "docs/application-evidence",
-        "docs/APPLICATION_FORM_DRAFT.md"
-    ],
-    "records_policy": {
-        "directory": "multi-agent/records",
-        "disallow_records_readme": true,
-        "reviewer_may_write_records": false,
-        "orchestrator_saves_review_output": true,
-        "naming_pattern": "TASK-YYYYMMDD-序号-类型.md"
-    },
-    "secrets_policy": {
-        "allow_secrets_in_repo": false,
-        "deepseek_dpapi_path": "%LOCALAPPDATA%\\Codex\\deepseek-review.json",
-        "grok_cli_fallback": "%USERPROFILE%\\.grok\\bin\\grok.exe",
-        "codex_config_source": "local codex-cli (~/.codex/config.toml)"
-    },
-    "automation_policy": {
-        "single_source_rules": true,
-        "disallow_duplicate_gemini_md": true,
-        "external_side_effects_require_confirmation": true,
-        "schedule_draft_only": true,
-        "max_rework_rounds": 3,
-        "url_only_comments_enforced": true,
-        "hooks_enabled": true
-    },
-    "search_policy": {
-        "autonomous_by_default": true,
-        "approval_required_triggers": [
-            "登录、付费、发邮件或消息、写入外部表格/文档/数据库、对外发布、git push/PR 或云端部署等项目外副作用",
-            "涉及 API Key、Token、账号邮箱、私密中转站凭证或可识别真实用户/患者隐私的外发",
-            "改写项目基线或将未核实检索结论直接写入正式需求/交付物",
-            "删除正式交付物、受保护只读原件或唯一审查证据",
-            "用户在当前任务中明确要求先审批再执行"
-        ]
-    },
-    "agents": [
-        {
-            "id": "orchestrator-gemini-4-neon",
-            "role": "orchestrator",
-            "display_name": "Gemini 4 Neon",
-            "model": "gemini-4-neon",
-            "runtime": "antigravity-native",
-            "requires_local_api_key": false,
-            "external_doc_url": "file:///D:/XiaoE-External-Docs/rules-guide.md",
-            "permissions": [
-                "orchestrate",
-                "plan",
-                "dispatch",
-                "save-review-records",
-                "decide-rework",
-                "single-point-edits"
-            ]
-        },
-        {
-            "id": "executor-codex-gpt-6.2",
-            "role": "executor",
-            "display_name": "CodexGPT 6.2",
-            "default_model": "gpt-6.2-sol",
-            "high_difficulty_model": "gpt-6.2-astra",
-            "runtime": "codex-cli",
-            "wrapper_script": ".agents/scripts/codex-exec.ps1",
-            "subagent_file": ".agents/agents/executor-codex.md",
-            "external_doc_url": "file:///D:/XiaoE-External-Docs/code-notes.md#codex-exec",
-            "permissions": [
-                "scoped-workspace-write",
-                "run-verification",
-                "write-execution-record"
-            ]
-        },
-        {
-            "id": "reviewer-deepseek-flash-1214",
-            "role": "reviewer",
-            "display_name": "DeepSeek Flash 1214",
-            "model": "deepseek-flash",
-            "runtime": "deepseek-http-dpapi",
-            "wrapper_script": ".agents/scripts/deepseek-review.ps1",
-            "subagent_file": ".agents/agents/reviewer-deepseek.md",
-            "external_doc_url": "file:///D:/XiaoE-External-Docs/code-notes.md#deepseek-review",
-            "permissions": [
-                "strict-read-only",
-                "no-file-write",
-                "no-records-write"
-            ]
-        },
-        {
-            "id": "search-grok-4.7",
-            "role": "search",
-            "display_name": "Grok 4.7",
-            "model": "grok-4.7",
-            "runtime": "grok-cli",
-            "wrapper_script": ".agents/scripts/grok-search.ps1",
-            "subagent_file": ".agents/agents/search-grok.md",
-            "external_doc_url": "file:///D:/XiaoE-External-Docs/code-notes.md#grok-search",
-            "permissions": [
-                "autonomous-read-only-search",
-                "write-search-records-only"
-            ]
-        }
+  "schema_version": "2.0",
+  "project_name": "小鹅陪练（起步轻盈）",
+  "workspace": ".",
+  "multi_agent_dir": "multi-agent",
+  "external_docs_url": "https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Rules-Guide",
+  "code_notes_url": "https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes",
+  "domain_focus": "微信小程序与微信云开发（CloudBase）、适老化膝关节康复交互、阿里云BodyPosture姿态识别、DashScope语音问答及合规要求",
+  "protected_dirs": [
+    "docs/source-materials",
+    "docs/application-evidence",
+    "docs/APPLICATION_FORM_DRAFT.md"
+  ],
+  "records_policy": {
+    "directory": "multi-agent/records",
+    "disallow_records_readme": true,
+    "reviewer_may_write_records": false,
+    "orchestrator_saves_review_output": true,
+    "naming_pattern": "TASK-YYYYMMDD-序号-类型.md"
+  },
+  "secrets_policy": {
+    "allow_secrets_in_repo": false,
+    "deepseek_dpapi_path": "%LOCALAPPDATA%\\Codex\\deepseek-review.json",
+    "grok_cli_fallback": "%USERPROFILE%\\.grok\\bin\\grok.exe",
+    "codex_config_source": "local codex-cli (~/.codex/config.toml)"
+  },
+  "automation_policy": {
+    "single_source_rules": true,
+    "disallow_duplicate_gemini_md": true,
+    "external_side_effects_require_confirmation": true,
+    "schedule_draft_only": true,
+    "max_rework_rounds": 3,
+    "url_only_comments_enforced": true,
+    "hooks_enabled": true
+  },
+  "search_policy": {
+    "autonomous_by_default": true,
+    "approval_required_triggers": [
+      "登录、付费、发邮件或消息、写入外部表格/文档/数据库、对外发布、git push/PR 或云端部署等项目外副作用",
+      "涉及 API Key、Token、账号邮箱、私密中转站凭证或可识别真实用户/患者隐私的外发",
+      "改写项目基线或将未核实检索结论直接写入正式需求/交付物",
+      "删除正式交付物、受保护只读原件或唯一审查证据",
+      "用户在当前任务中明确要求先审批再执行"
     ]
+  },
+  "agents": [
+    {
+      "id": "orchestrator-gemini-4-neon",
+      "role": "orchestrator",
+      "display_name": "Gemini 4 Neon",
+      "model": "gemini-4-neon",
+      "runtime": "antigravity-native",
+      "requires_local_api_key": false,
+      "external_doc_url": "https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Rules-Guide",
+      "permissions": [
+        "orchestrate",
+        "plan",
+        "dispatch",
+        "save-review-records",
+        "decide-rework",
+        "single-point-edits"
+      ]
+    },
+    {
+      "id": "executor-codex-gpt-6.2",
+      "role": "executor",
+      "display_name": "CodexGPT 6.2",
+      "default_model": "gpt-6.2-sol",
+      "high_difficulty_model": "gpt-6.2-astra",
+      "runtime": "codex-cli",
+      "wrapper_script": ".agents/scripts/codex-exec.ps1",
+      "subagent_file": ".agents/agents/executor-codex.md",
+      "external_doc_url": "https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes#codex-exec",
+      "permissions": [
+        "scoped-workspace-write",
+        "run-verification",
+        "write-execution-record"
+      ]
+    },
+    {
+      "id": "reviewer-deepseek-flash-1214",
+      "role": "reviewer",
+      "display_name": "DeepSeek Flash 1214",
+      "model": "deepseek-flash",
+      "runtime": "deepseek-http-dpapi",
+      "wrapper_script": ".agents/scripts/deepseek-review.ps1",
+      "subagent_file": ".agents/agents/reviewer-deepseek.md",
+      "external_doc_url": "https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes#deepseek-review",
+      "permissions": [
+        "strict-read-only",
+        "no-file-write",
+        "no-records-write"
+      ]
+    },
+    {
+      "id": "search-grok-4.7",
+      "role": "search",
+      "display_name": "Grok 4.7",
+      "model": "grok-4.7",
+      "runtime": "grok-cli",
+      "wrapper_script": ".agents/scripts/grok-search.ps1",
+      "subagent_file": ".agents/agents/search-grok.md",
+      "external_doc_url": "https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes#grok-search",
+      "permissions": [
+        "autonomous-read-only-search",
+        "write-search-records-only"
+      ]
+    }
+  ],
+  "wiki_url": "https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Home"
 }

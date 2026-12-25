@@ -1,4 +1,4 @@
-﻿# Docs: file:///D:/XiaoE-External-Docs/code-notes.md#grok-search
+﻿# Docs: https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes#grok-search
 [CmdletBinding()]
 param(
     [string]$Query,

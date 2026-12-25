@@ -1,6 +1,6 @@
 # 任务路由与模型分流规则（routing.md）
 
-权威总册：`file:///D:/XiaoE-External-Docs/rules-guide.md`
+权威总册：`https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Rules-Guide`
 
 ## 1. 三级调度路由
 

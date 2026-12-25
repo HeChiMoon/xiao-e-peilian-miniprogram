@@ -7,7 +7,6 @@ $RECYCLE.BIN/
 .DS_Store
 .fseventsd
 .Spotlight-V100
-.TemporaryItems
 .Trashes
 
 # Node.js
@@ -22,12 +21,7 @@ AccessKey.csv
 .idea/
 __pycache__/
 *.pyc
-.claude/*
-!.claude/skills/
-!.claude/skills/**
-.claude/settings.json
-.claude/settings.local.json
-.claude/worktrees/
+multi-agent/records/
 project.private.config.json
 
 # Temp assets / debug frames
@@ -37,6 +31,3 @@ _pose_video_frames/
 # Local reference media not used by miniprogram runtime
 pose/
 video/
-
-# Local multi-agent task records (keep framework & config tracked)
-multi-agent/records/

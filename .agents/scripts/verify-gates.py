@@ -1,4 +1,4 @@
-# Docs: file:///D:/XiaoE-External-Docs/code-notes.md#verify-gates
+# Docs: https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes#verify-gates
 import argparse
 import ast
 import io

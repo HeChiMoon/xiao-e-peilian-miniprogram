@@ -1,6 +1,6 @@
 # 小鹅陪练（起步轻盈） 多智能体协同目录（multi-agent）
 
-本目录保存工作区内的四角色多智能体配置文件与任务归档记录；权威规则主源位于外部文档中心 `file:///D:/XiaoE-External-Docs/rules-guide.md`，脚本说明位于 `file:///D:/XiaoE-External-Docs/code-notes.md`。
+本目录保存工作区内的四角色多智能体配置文件与任务归档记录；权威规则主源位于外部文档中心 `https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Rules-Guide`，脚本说明位于 `https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes`。
 
 ## 目录结构
 
@@ -12,5 +12,5 @@
 
 ## 常用命令
 
-- 门禁自检：`python -B .agents/scripts/verify-gates.py --mode cli --workspace "D:\微信小程序"`
+- 门禁自检：`python -B .agents/scripts/verify-gates.py --mode cli --workspace "<项目根目录>"`
 - 配置本机 DeepSeek DPAPI 凭据：`powershell -NoProfile -ExecutionPolicy Bypass -File ".agents/scripts/configure-deepseek.ps1"`

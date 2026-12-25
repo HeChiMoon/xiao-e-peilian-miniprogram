@@ -38,7 +38,7 @@ function extractBindingCode(raw) {
       return String(parsed.bindingCode).trim()
     }
   } catch (error) {
-    // Docs: file:///D:/XiaoE-External-Docs/code-notes.md#caregiver-qr-json-parse
+    // Docs: https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes#caregiver-qr-json-parse
   }
 
   return decoded

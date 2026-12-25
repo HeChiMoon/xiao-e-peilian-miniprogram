@@ -295,7 +295,7 @@ Page({
     this.recordStartTime = Date.now()
     this.setData({ voiceStatus: '准备录音，请继续按住。' })
 
-    // Docs: file:///D:/XiaoE-External-Docs/code-notes.md#chat-voice-record-safety-timer
+    // Docs: https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes#chat-voice-record-safety-timer
     if (this._recordSafetyTimer) {
       clearTimeout(this._recordSafetyTimer)
     }

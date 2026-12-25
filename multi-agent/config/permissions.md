@@ -1,6 +1,6 @@
 # 权限边界与审批红线（permissions.md）
 
-权威总册：`file:///D:/XiaoE-External-Docs/rules-guide.md`
+权威总册：`https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Rules-Guide`
 
 ## 1. 四角色权限矩阵
 

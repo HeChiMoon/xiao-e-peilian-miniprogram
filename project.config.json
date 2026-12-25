@@ -81,15 +81,7 @@
       },
       {
         "type": "folder",
-        "value": ".claude"
-      },
-      {
-        "type": "folder",
         "value": ".agents"
-      },
-      {
-        "type": "folder",
-        "value": ".antigravity"
       },
       {
         "type": "folder",
@@ -100,16 +92,20 @@
         "value": "multi-agent"
       },
       {
-        "type": "file",
-        "value": "AGENTS.md"
-      },
-      {
-        "type": "file",
-        "value": "CLAUDE.md"
+        "type": "folder",
+        "value": "docs"
       },
       {
         "type": "folder",
-        "value": "docs"
+        "value": "pose"
+      },
+      {
+        "type": "folder",
+        "value": "video"
+      },
+      {
+        "type": "file",
+        "value": "AGENTS.md"
       },
       {
         "type": "file",

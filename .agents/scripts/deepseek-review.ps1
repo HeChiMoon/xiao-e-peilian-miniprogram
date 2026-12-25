@@ -1,4 +1,4 @@
-# Docs: file:///D:/XiaoE-External-Docs/code-notes.md#deepseek-review
+# Docs: https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes#deepseek-review
 [CmdletBinding()]
 param(
     [Parameter(Mandatory = $true)]

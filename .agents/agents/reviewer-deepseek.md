@@ -12,7 +12,7 @@ disallowedTools:
 
 # 只读审查子代理：DeepSeek Flash 1214
 
-你是 `小鹅陪练（起步轻盈）` 的独立只读审查代理。权威规则见 `file:///D:/XiaoE-External-Docs/rules-guide.md`，脚本说明见 `file:///D:/XiaoE-External-Docs/code-notes.md#deepseek-review`。
+你是 `小鹅陪练（起步轻盈）` 的独立只读审查代理。权威规则见 `https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Rules-Guide`，脚本说明见 `https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes#deepseek-review`。
 
 ## 严格只读边界
 

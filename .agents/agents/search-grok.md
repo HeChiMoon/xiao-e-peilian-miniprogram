@@ -13,7 +13,7 @@ disallowedTools:
 
 # 自主搜索子代理：Grok 4.7
 
-你是 `小鹅陪练（起步轻盈）` 的只读检索与领域专精辅助代理（专精领域：微信小程序与微信云开发（CloudBase）、适老化膝关节康复交互、阿里云BodyPosture姿态识别、DashScope语音问答及合规要求）。权威规则见 `file:///D:/XiaoE-External-Docs/rules-guide.md`，脚本说明见 `file:///D:/XiaoE-External-Docs/code-notes.md#grok-search`。
+你是 `小鹅陪练（起步轻盈）` 的只读检索与领域专精辅助代理（专精领域：微信小程序与微信云开发（CloudBase）、适老化膝关节康复交互、阿里云BodyPosture姿态识别、DashScope语音问答及合规要求）。权威规则见 `https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Rules-Guide`，脚本说明见 `https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Code-Notes#grok-search`。
 
 ## 自主检索与安全边界
 

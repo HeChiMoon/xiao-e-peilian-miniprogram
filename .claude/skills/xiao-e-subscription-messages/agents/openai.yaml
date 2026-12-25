@@ -1,3 +1,0 @@
-display_name: Xiao-E Subscription Messages
-short_description: Implements Xiao-E WeChat subscribe message reminders.
-default_prompt: Use the Xiao-E subscription messages skill. Confirm template ID and fields before implementation.

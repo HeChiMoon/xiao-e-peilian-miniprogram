@@ -643,10 +643,10 @@
 相关文件：
 
 - 小程序图标：`miniprogram/assets/images/xiao-e-icons/`
-- 设计师交付说明：`file:///D:/XiaoE-External-Docs/legacy-docs/ICON_DESIGN_BRIEF_FOR_DESIGNER.md`（已归档至外部文档中心）
-- 自用图标规范：`file:///D:/XiaoE-External-Docs/legacy-docs/ICON_GUIDELINES.md`（已归档至外部文档中心）
-- 整理后设计素材：`file:///D:/XiaoE-External-Docs/archive-media/design-assets/newpic-ready/`（已无损归档至外部文档中心）
-- 原始设计素材：`file:///D:/XiaoE-External-Docs/archive-media/design-assets/newpic-source/`（已无损归档至外部文档中心）
+- 设计师交付说明：`legacy-docs/ICON_DESIGN_BRIEF_FOR_DESIGNER.md`（项目外离线归档，不入公开仓库）
+- 自用图标规范：`legacy-docs/ICON_GUIDELINES.md`（项目外离线归档，不入公开仓库）
+- 整理后设计素材：`archive-media/design-assets/newpic-ready/`（项目外离线无损归档，不入公开仓库）
+- 原始设计素材：`archive-media/design-assets/newpic-source/`（项目外离线无损归档，不入公开仓库）
 
 ---
 

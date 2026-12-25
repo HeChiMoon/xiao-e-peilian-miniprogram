@@ -124,16 +124,16 @@
 
 - 核心页面正在统一为小鹅 Demo 风格
 - 身份选择、老人注册、资料页、子女绑定、训练记录、健康档案、检测历史和语音助手已接入新图标
-- 图标设计交接文档已归档至 `file:///D:/XiaoE-External-Docs/legacy-docs/ICON_DESIGN_BRIEF_FOR_DESIGNER.md`
+- 图标设计交接文档已归档至项目外离线归档目录：`legacy-docs/ICON_DESIGN_BRIEF_FOR_DESIGNER.md`
 - 已整理的小程序图标资源在 `miniprogram/assets/images/xiao-e-icons/`
-- 设计源图和整理后素材已无损归档至 `file:///D:/XiaoE-External-Docs/archive-media/design-assets/newpic-source/` 与 `file:///D:/XiaoE-External-Docs/archive-media/design-assets/newpic-ready/`
+- 设计源图和整理后素材已无损归档至项目外离线归档目录：`archive-media/design-assets/newpic-source/` 与 `archive-media/design-assets/newpic-ready/`（不入公开仓库）
 
 ## 工程结构
 
 - 小程序主工程：`miniprogram/`
 - 云函数目录：`cloudfunctions/`
 - AI Agent 协作与工作约定入口：根目录 `AGENTS.md`
-- 外部文档中心：`file:///D:/XiaoE-External-Docs/README.md`，作为规则手册、代码说明与架构技术债的单一真相源
+- 外部文档中心：`https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Home`，作为规则手册、代码说明与架构技术债的单一真相源
 - PRD：`PRD.md`
 - 项目状态文档：`PROJECT_STATUS.md`
 - 数据库初始化说明：`CLOUD_DATABASE_SETUP.md`
@@ -232,7 +232,7 @@
 ## 建议先读的文档
 
 - `AGENTS.md`：AI Agent 协作与工作约定入口
-- `file:///D:/XiaoE-External-Docs/README.md`：规则手册、代码说明与架构技术债单一真相源
+- `https://github.com/HeChiMoon/xiao-e-peilian-miniprogram/wiki/Home`：规则手册、代码说明与架构技术债单一真相源
 - `PRD.md`：当前产品边界、主流程、未来规划
 - `PROJECT_STATUS.md`：当前开发进度、已完成能力、已知问题
 - `CLOUD_DATABASE_SETUP.md`：数据库集合初始化
